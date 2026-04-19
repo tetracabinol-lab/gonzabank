@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&family=Inter:wght@400;500;600&family=Anton&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-mono: "Share Tech Mono", monospace;
+  --font-display: "Anton", sans-serif;
+
+  --color-neon-blue: #00f5ff;
+  --color-neon-wine: #8b1e62;
+  --color-neon-pink: #ff00aa;
+  --color-cyber-black: #0a0a0f;
+  --color-cyber-dark: rgba(15, 15, 35, 0.9);
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-white font-sans selection:bg-neon-pink selection:text-white;
+    background-image: 
+      linear-gradient(rgba(0, 245, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 245, 255, 0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+  }
+}
+
+.glitch-text {
+  animation: glitch 2s infinite alternate;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 0 var(--color-neon-pink), -2px 0 var(--color-neon-blue); }
+  100% { text-shadow: -2px 0 var(--color-neon-pink), 2px 0 var(--color-neon-blue); }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.neon-border {
+  @apply border border-neon-blue rounded;
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.15);
+}
+
+.neon-border-wine {
+  @apply border-2 border-neon-wine rounded;
+  box-shadow: 0 0 15px rgba(139, 30, 98, 0.2);
+}
+
+.glass {
+  @apply bg-cyber-dark/80 backdrop-blur-xl border border-white/10;
+}

@@ -1,0 +1,308 @@
+{
+  "kpis": [
+    {
+      "id": "revenue",
+      "title": "NEON REVENUE",
+      "value": "$2.4M",
+      "change": "+24%",
+      "color": "blue"
+    },
+    {
+      "id": "leads",
+      "title": "HYPER LEADS",
+      "value": "12.8k",
+      "change": "+15%",
+      "color": "pink"
+    },
+    {
+      "id": "conversion",
+      "title": "CONVERSION CORE",
+      "value": "94.2%",
+      "change": "+4.1%",
+      "color": "wine"
+    },
+    {
+      "id": "chats",
+      "title": "CHAT BUSINESS 300",
+      "value": "312/300",
+      "change": "GOAL_MET",
+      "color": "pink"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Proposal Stage",
+      "desc": "28 business proposals active in the neon pipeline."
+    },
+    {
+      "title": "Negotiation Mode",
+      "desc": "12 direct B2B/B2AI negotiations in progress."
+    },
+    {
+      "title": "Won Business",
+      "desc": "9 contracts secured this cycle • +$128K Revenue."
+    }
+  ],
+  "chartData": [
+    { "name": "Jan", "pipeline": 420, "revenue": 310, "aiAdoption": 34 },
+    { "name": "Feb", "pipeline": 680, "revenue": 490, "aiAdoption": 51 },
+    { "name": "Mar", "pipeline": 920, "revenue": 670, "aiAdoption": 67 },
+    { "name": "Apr", "pipeline": 1150, "revenue": 850, "aiAdoption": 82 },
+    { "name": "May", "pipeline": 1380, "revenue": 1040, "aiAdoption": 91 },
+    { "name": "Jun", "pipeline": 1720, "revenue": 1290, "aiAdoption": 97 }
+  ],
+  "bankingNodes": [
+    { "text": "1. AI KYC Chat", "color": "blue" },
+    { "text": "2. Conversational Onboarding", "color": "pink" },
+    { "text": "3. Real-time Credit Scoring", "color": "wine" },
+    { "text": "4. Fraud Detection Chat", "color": "blue" },
+    { "text": "5. Personalized Wealth Advice", "color": "pink" },
+    { "text": "6. Regulatory Compliance Bot", "color": "wine" },
+    { "text": "7. Instant Loan Approval", "color": "blue" }
+  ],
+  "negotiationSteps": [
+    { "title": "1. Primary Paper Ingestion", "desc": "Bank A uploads LC / SBLC / Guarantee via secure chat", "time": "15 sec" },
+    { "title": "2. AI Negotiation Engine", "desc": "B2AI Agent compares terms and proposes counterparty in real-time", "time": "45 sec" },
+    { "title": "3. Bank-to-Bank Live Chat", "desc": "Direct negotiation between banks with AI as mediator", "time": "2-4 min" },
+    { "title": "4. Back-to-Back Issuance", "desc": "Bank B generates Back-to-Back Paper with synchronized terms", "time": "30 sec" },
+    { "title": "5. Digital Signature + Blockchain", "desc": "Automatic execution and immutable ledger recording", "time": "10 sec" }
+  ],
+  "negotiationPerformance": [
+    { "name": "Traditional", "time": 48, "success": 62 },
+    { "name": "AI Chat v4.0", "time": 0.15, "success": 99 }
+  ],
+  "closeWonNodes": [
+    { "text": "1. Agreement Signed (AI Chat Confirmed)", "color": "blue" },
+    { "text": "2. Transactional Data Sync B2B / B2AI", "color": "pink" },
+    { "text": "3. Smart Contract Trigger", "color": "wine" },
+    { "text": "4. Payment Instant Blockchain Verified", "color": "blue" },
+    { "text": "5. CLOSE WON Deal Archived + Rewards", "color": "pink" }
+  ],
+  "initialDeals": [
+    { "id": 1, "title": "Back-to-Back LC $450K", "type": "B2B", "value": 450000 },
+    { "id": 2, "title": "Cross-Border Payment $120K", "type": "B2AI", "value": 120000 },
+    { "id": 3, "title": "Trade Finance SBLC $890K", "type": "B2B", "value": 890000 },
+    { "id": 4, "title": "AI Credit Line $2.1M", "type": "B2AI", "value": 2100000 },
+    { "id": 5, "title": "Corporate Treasury Swap $670K", "type": "B2B", "value": 670000 }
+  ],
+  "riskFactors": [
+    { "id": "econ_crisis", "title": "ECONOMY CRISIS BOLIVIA", "impact": "GLOBAL_DEAL_FREEZE", "group": "GENERAL" },
+    { "id": "miner_strike", "title": "MINEROS STRIKE BLOCK", "impact": "B2B_LOCK_0x33", "group": "MINEROS" },
+    { "id": "aimara_block", "title": "AIMARA/QUECHUA BLOCKADE", "impact": "NODE_TRAFFIC_INTERRUPTION", "group": "ANDES" },
+    { "id": "guarani_lock", "title": "GUARANI RESOURCE LOCK", "impact": "EXPORT_CREDIT_DELAY", "group": "ORIENTE" }
+  ],
+  "unblockIndigenousNodes": [
+    { "text": "1. Detección Automática de Lengua", "color": "blue" },
+    { "text": "2. Activación Modo Indígena", "color": "pink" },
+    { "text": "3. Traducción Real mBART/NLLB", "color": "wine" },
+    { "text": "4. Negociación Bank-to-Bank Nativa", "color": "blue" },
+    { "text": "5. Generación Back-to-Back Bilingüe", "color": "pink" },
+    { "text": "6. Verificación Cultural y Legal", "color": "wine" },
+    { "text": "7. Ejecución Smart Contract", "color": "blue" },
+    { "text": "8. CLOSE WON + Archivo Bilingüe", "color": "green" }
+  ],
+  "recommendedTech": [
+    { "tech": "NLLB-200 (Meta)", "langs": "Aymara, Quechua, Guaraní + 197", "pro": "Traducción directa multilingüe" },
+    { "tech": "mBART + Synthetic Data", "langs": "Aymara, Guaraní, Quechua", "pro": "Mejora chrF++ con datos sintéticos" },
+    { "tech": "AIkuaa (Guaraní)", "langs": "Guaraní (voz y texto)", "pro": "Proyecto comunitario con mingas" },
+    { "tech": "Latam-GPT", "langs": "Quechua, Aymara", "pro": "Enfoque en lenguas andinas" }
+  ],
+  "translationExamples": [
+    { "term": "Letra de Crédito (LC)", "aimara": "Qillqata Qullqi", "quechua": "Crédito Carta", "guarani": "Letra de Crédito" },
+    { "term": "Back-to-Back Papers", "aimara": "Qhipa-qhipa Qillqatanaka", "quechua": "Pata-pata Documentos", "guarani": "Back-to-Back Papeles" },
+    { "term": "Smart Contract", "aimara": "Inteligente Contrato", "quechua": "Yachayniyuq Contrato", "guarani": "Contrato Inteligente" }
+  ],
+  "indigenousImpactData": [
+    { "name": "Tradicional", "time": 48, "inclusion": 32, "satisfaction": 45 },
+    { "name": "Soporte AI Indígena", "time": 3.5, "inclusion": 94, "satisfaction": 98 }
+  ],
+  "randomPools": {
+    "banks": [
+      "Banco Unión (La Paz)", "Banco BISA", "Banco Mercantil Santa Cruz", 
+      "BBVA Bolivia", "Banco Nacional de Paraguay", "Banco de Crédito del Perú", 
+      "Banco Itaú Bolivia", "Central AI Guardian Bank"
+    ],
+    "goods": [
+      "Quinoa orgánica boliviana", "Litio procesado", "Cobre refinado", 
+      "Soja premium paraguaya", "Café especial boliviano", 
+      "Textiles aimara artesanales", "Minerales estratégicos", 
+      "Aceite de palma sostenible"
+    ],
+    "incoterms": ["FOB", "CIF", "EXW", "FCA", "DAP"],
+    "languages": ["Aimara", "Quechua", "Guaraní"]
+  },
+  "pipelineDeals": [
+    { "id": 1, "type": "B2B", "title": "Empresa Tech SA", "amount": 245000, "status": "won", "prob": 95, "revenue": 245000, "closeDate": "2026-04-10" },
+    { "id": 2, "type": "B2C", "title": "Cliente Premium", "amount": 8900, "status": "won", "prob": 100, "revenue": 8900, "closeDate": "2026-04-05" },
+    { "id": 3, "type": "B2AI", "title": "AI Agent Procurement", "amount": 67000, "status": "won", "prob": 88, "revenue": 67000, "closeDate": "2026-04-15" },
+    { "id": 4, "type": "B2B", "title": "Corporación Logística", "amount": 180000, "status": "stop_loss", "prob": 25, "revenue": 0, "closeDate": "Pendiente" },
+    { "id": 5, "type": "B2C", "title": "Usuario Final", "amount": 3200, "status": "lost", "prob": 0, "revenue": 0, "closeDate": "2026-03-28" },
+    { "id": 6, "type": "B2AI", "title": "Sistema IA Autónomo", "amount": 92000, "status": "negotiating", "prob": 70, "revenue": 0, "closeDate": "2026-05-20" }
+  ],
+  "aiModelingTools": [
+    { "name": "PrometAI", "desc": "Business plans con AI market research & financial modeling.", "type": "Strategy" },
+    { "name": "VentureKit", "desc": "Pitch decks automáticos y modelado de escenarios VC-ready.", "type": "Equity" },
+    { "name": "Strategyzer AI", "desc": "Versión oficial del Business Model Canvas potenciada por IA.", "type": "Framework" },
+    { "name": "Convoboss AI", "desc": "Generación de canvases completos en Office/PDF por prompt.", "type": "Generator" },
+    { "name": "Boardmix AI", "desc": "IA colaborativa para diagramas visuales y canvases estratégicos.", "type": "Collab" },
+    { "name": "Visual Paradigm AI", "desc": "Modelado visual profesional con sugerencias inteligentes.", "type": "Design" },
+    { "name": "StratNavApp", "desc": "AI strategic guidance para startups y planeación compleja.", "type": "Navigation" },
+    { "name": "IdeaBuddy", "desc": "Validación de ideas y modelado de negocio asistido.", "type": "Validation" },
+    { "name": "Miro AI", "desc": "Insights predictivos en tiempo real dentro de pizarras.", "type": "Collab" },
+    { "name": "Canva Magic Write", "desc": "Redacción de planes y borradores estratégicos con GPT.", "type": "Content" }
+  ],
+  "b2bSuiteTools": [
+    { "name": "Demandbase", "desc": "Account-Based Marketing (ABM) premium con IA GTM.", "type": "ABM" },
+    { "name": "6sense", "desc": "Inteligencia de intencionalidad y scoring predictivo.", "type": "Intent" },
+    { "name": "HubSpot AI", "desc": "CRM + Automatización Inbound con asistentes generativos.", "type": "CRM" },
+    { "name": "Apollo.io", "desc": "Base de datos y prospección AI para leads globales.", "type": "Leads" },
+    { "name": "Clari", "desc": "Forecasting de revenue y salud del pipeline predictivo.", "type": "Forecasting" },
+    { "name": "Default", "desc": "Automatización RevOps e Inbound para equipos GTM.", "type": "RevOps" },
+    { "name": "Amplemarket", "desc": "Lead generation y outbound todo-en-uno.", "type": "Outbound" },
+    { "name": "Factors.ai", "desc": "Atribución multi-touch y journey mapping estratégico.", "type": "Analytics" },
+    { "name": "Regie.ai", "desc": "Secuencias de outreach personalizadas a escala.", "type": "Content" },
+    { "name": "Fireflies.ai", "desc": "Análisis de llamadas y sincronización automática a CRM.", "type": "Voice" }
+  ],
+  "stopLossConfig": {
+    "threshold": 8000000,
+    "warningColor": "red",
+    "alertMessage": "STOP LOSS ACTIVATED"
+  },
+  "brokerageAutomation": {
+    "sourcedLeads": [
+      { "id": "BR_K_92", "source": "Global Node 0x44", "value": 1450000, "risk": 12, "type": "Commodity" },
+      { "id": "BR_X_01", "source": "Andean Signal 0x99", "value": 3120000, "risk": 45, "type": "Energy" },
+      { "id": "BR_M_33", "source": "Amazon Core 0x55", "value": 850000, "risk": 8, "type": "Agro" }
+    ],
+    "executionSteps": [
+      "1. Automated Source Identification",
+      "2. Neural Risk Profiling",
+      "3. Liquidity Bridge Active",
+      "4. Brokerage Execution Trigger"
+    ]
+  },
+  "aiModels100": [
+    { "name": "Gemini 3.1 Pro", "vendor": "Google", "cat": "Frontier", "desc": "Contexto 1M+, Multimodal, Líder en razonamiento." },
+    { "name": "GPT-5.4 (xhigh)", "vendor": "OpenAI", "cat": "Frontier", "desc": "Mejor All-Rounder, ecosistema masivo." },
+    { "name": "Claude Opus 4.6", "vendor": "Anthropic", "cat": "Frontier", "desc": "Rey del coding y razonamiento adaptativo." },
+    { "name": "GPT-5.3 Codex", "vendor": "OpenAI", "cat": "Coding", "desc": "Especialista en programación avanzada." },
+    { "name": "Claude Sonnet 4.6", "vendor": "Anthropic", "cat": "Coding", "desc": "Mejor relación calidad-precio desarrollo." },
+    { "name": "Grok 4", "vendor": "xAI", "cat": "Frontier", "desc": "Datos tiempo real y fuerte razonamiento." },
+    { "name": "GLM-5.1", "vendor": "Zhipu AI", "cat": "Frontier", "desc": "Lógica avanzada y costo optimizado." },
+    { "name": "Kimi K2.5", "vendor": "Moonshot", "cat": "Frontier", "desc": "Performance en agentic y coding." },
+    { "name": "DeepSeek V3.2", "vendor": "DeepSeek", "cat": "Frontier", "desc": "Eficiencia extrema en matemáticas." },
+    { "name": "Llama 4 Maverick", "vendor": "Meta", "cat": "OpenSource", "desc": "SOTA Open Source con contexto masivo." },
+    { "name": "Sora 2", "vendor": "OpenAI", "cat": "Multimodal", "desc": "Generación de video hiperrealista." },
+    { "name": "Veo 3", "vendor": "Google", "cat": "Multimodal", "desc": "Cinematic AI video generator." },
+    { "name": "Midjourney v7", "vendor": "Midjourney", "cat": "Multimodal", "desc": "Líder en fotorrealismo artístico." },
+    { "name": "Flux.1", "vendor": "BFL", "cat": "Multimodal", "desc": "Top open quality image gen." },
+    { "name": "Qwen 3.5", "vendor": "Alibaba", "cat": "Regional", "desc": "Poderoso modelo chino multimodal." },
+    { "name": "Command R+", "vendor": "Cohere", "cat": "Agents", "desc": "Líder en RAG y workflows empresariales." },
+    { "name": "Phi-4", "vendor": "Microsoft", "cat": "OpenSource", "desc": "Best-in-class SLM (Small Language Model)." },
+    { "name": "Mistral Large 2", "vendor": "Mistral", "cat": "OpenSource", "desc": "Eficiencia europea SOTA." },
+    { "name": "ElevenLabs v3", "vendor": "ElevenLabs", "cat": "Multimodal", "desc": "Voz IA indistinguible de humana." },
+    { "name": "Suno v5", "vendor": "Suno", "cat": "Multimodal", "desc": "Composición musical completa por prompt." },
+    { "name": "Ideogram 2.0", "vendor": "Ideogram", "cat": "Multimodal", "desc": "Tipografía y diseño gráfico IA." },
+    { "name": "Runway Gen-4", "vendor": "Runway", "cat": "Multimodal", "desc": "Edición y gen de video profesional." },
+    { "name": "Stable Diffusion 4", "vendor": "Stability", "cat": "OpenSource", "desc": "Siguiente gen de imagen descentralizada." },
+    { "name": "Gemma 3", "vendor": "Google", "cat": "OpenSource", "desc": "Potente motor ligero de Google." },
+    { "name": "Character.ai v2", "vendor": "CAI", "cat": "Others", "desc": "Roleplay e interacción emocional." },
+    { "name": "Yi-Large", "vendor": "01.AI", "cat": "Regional", "desc": "Modelo chino de alta performance." },
+    { "name": "Doubao", "vendor": "ByteDance", "cat": "Regional", "desc": "Ecosistema TikTok AI integration." },
+    { "name": "Hunyuan", "vendor": "Tencent", "cat": "Regional", "desc": "Multiterminología y social AI." },
+    { "name": "Ernie 4.5", "vendor": "Baidu", "cat": "Regional", "desc": "Search & Knowledge leader (China)." },
+    { "name": "Inflection-3", "vendor": "Inflection", "cat": "Others", "desc": "EQ focus and personal assistance." },
+    { "name": "Falcon 2", "vendor": "TII", "cat": "OpenSource", "desc": "Open innovation de UAE." },
+    { "name": "Snowflake Arctic", "vendor": "Snowflake", "cat": "Agents", "desc": "Enterprise data & coding focus." },
+    { "name": "Reka Core", "vendor": "Reka", "cat": "Others", "desc": "Multimodal nativo optimizado." },
+    { "name": "Aya (Cohere)", "vendor": "Cohere", "cat": "Regional", "desc": "Enfoque en lenguas subrepresentadas." },
+    { "name": "Devin Agent", "vendor": "Cognition", "cat": "Agents", "desc": "Ingeniero de software autónomo." },
+    { "name": "OpenAI o1-pro", "vendor": "OpenAI", "cat": "Agents", "desc": "Razonamiento lento por cadena de pensamiento." },
+    { "name": "Mistral Pixtral", "vendor": "Mistral", "cat": "Multimodal", "desc": "Visión nativa europea." },
+    { "name": "Olympus 2", "vendor": "Amazon", "cat": "Frontier", "desc": "Escalabilidad masiva en AWS." },
+    { "name": "Titan Text v2", "vendor": "Amazon", "cat": "Frontier", "desc": "Solidez empresarial en la nube." },
+    { "name": "Claude Haiku 4.6", "vendor": "Anthropic", "cat": "Coding", "desc": "Mini modelo, máxima velocidad de coding." }
+  ],
+  "propTechTips": [
+    { "tip": "Identify a real pain: manual processes are slow.", "origin": "General Founder Experience" },
+    { "tip": "Start on nights and weekends while employed.", "origin": "Risk Management" },
+    { "tip": "Validate with real architects/constructors.", "origin": "User Research" },
+    { "tip": "Don't seek total disruption; fix small pains.", "origin": "MVP Strategy" },
+    { "tip": "Be Brutalist: efficient, no-fluff solutions.", "origin": "Design Philosophy" },
+    { "tip": "Generative Design: optimize structures via AI.", "origin": "AI Architecture" },
+    { "tip": "Combine 12y Architecture + current IA Engineering.", "origin": "Personal Edge" },
+    { "tip": "The WOW moment is when passion beats current job.", "origin": "Founder Mindset" },
+    { "tip": "Fear of failure < regret of not trying.", "origin": "Psychology" },
+    { "tip": "Build a Simple script (Python/AI) for data analysis.", "origin": "Technical Start" },
+    { "tip": "Build an MVP that solves ONE specific problem.", "origin": "Execution" },
+    { "tip": "Start as an internal tool for your own firm.", "origin": "Testing" },
+    { "tip": "Use accessible AI: Generative and Computer Vision.", "origin": "Tech Stack" },
+    { "tip": "Free trials in exchange for real stakeholder feedback.", "origin": "Market Entry" },
+    { "tip": "Scalability focus from Day 1.", "origin": "Architecture" },
+    { "tip": "Find a technical co-founder or strengthen IA skills.", "origin": "Team" },
+    { "tip": "University projects as POC (Proof of Concept).", "origin": "Academic Synergy" },
+    { "tip": "Look at Latam models: QuintoAndar, Loft, La Haus.", "origin": "Regional Context" },
+    { "tip": "Integrate Fintech Lending: AI risk scoring for RE.", "origin": "Combination" },
+    { "tip": "Document everything: site photos, real problems.", "origin": "Pitch Content" },
+    { "tip": "Raise small family/friends capital first.", "origin": "Funding" },
+    { "tip": "Validation through early revenue (even small).", "origin": "Sustainability" },
+    { "tip": "Focus on B2B (Firms/Constructors) first.", "origin": "Sales" },
+    { "tip": "Balanced team: Real Estate + AI Tech + Sales.", "origin": "Equity" },
+    { "tip": "Patience: Real estate is slow and conservative.", "origin": "Market Dynamics" },
+    { "tip": "Learn from previous failures (or Golem iterations).", "origin": "Resilience" },
+    { "tip": "Solve bureaucracy/transparency in UX.", "origin": "Value Proposition" },
+    { "tip": "Use your Artistic/Melancholic vision for UI/UX.", "origin": "Creative Edge" },
+    { "tip": "Protect your IP and algorithmic secrets sớm.", "origin": "Legal" },
+    { "tip": "Build what you would use at Architecture Golem.", "origin": "Authenticity" }
+  ],
+  "strategicProfile": {
+    "name": "Alejandro Golem",
+    "experience": 12,
+    "specialties": ["Architecture", "Brutalism", "AI Engineering", "Innovation", "Fintech Lending"],
+    "personality": "Melancholic Artistic Brutalist",
+    "currentAcademy": "UNICEN",
+    "currentFocus": "PropTech x ConTech IA"
+  },
+  "golemVentureModels": [
+    {
+      "id": "modelA",
+      "title": "Generative Design Brutalista SaaS",
+      "focus": "ConTech",
+      "desc": "Optimización estructural por IA. Minimiza material, maximiza estética honesta.",
+      "roi": "340%",
+      "tag": "CRITICAL_STRUCTURE"
+    },
+    {
+      "id": "modelB",
+      "title": "Auto-Inspection Vision AI",
+      "focus": "ConTech",
+      "desc": "Detección de fallos en hormigón y avances reales vs plano mediante Computer Vision.",
+      "roi": "120%",
+      "tag": "QUALITY_CONTROL"
+    },
+    {
+      "id": "modelC",
+      "title": "Digital Twin Risk Predictor",
+      "focus": "ConTech",
+      "desc": "Predicción de sobrecostos y retrasos mediante gemelos digitales neurales.",
+      "roi": "210%",
+      "tag": "LOSS_PREVENTION"
+    },
+    {
+      "id": "modelE",
+      "title": "AI Property Lending P2P",
+      "focus": "PropFinTech",
+      "desc": "Scoring de crédito analizando planos e historial de obra. Tu expertise real en código.",
+      "roi": "450%",
+      "tag": "FINANCIAL_CORE"
+    },
+    {
+      "id": "modelG",
+      "title": "Golem IA Integral Suite",
+      "focus": "Hybrid",
+      "desc": "Diseño + Inspección + Scoring en una interfaz brutalista unificada.",
+      "roi": "580%",
+      "tag": "MAINFRAME"
+    }
+  ]
+}
